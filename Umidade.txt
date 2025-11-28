@@ -1,0 +1,22 @@
+Iniciando leitura do DHT11...
+TEMP: 26.0 C  |  UMID: 6.0 %
+TEMP: 26.0 C  |  UMID: 6.0 %
+TEMP: 26.0 C  |  UMID: 6.0 %
+TEMP: 26.0 C  |  UMID: 6.0 %
+TEMP: 26.0 C  |  UMID: 6.0 %
+TEMP: 26.0 C  |  UMID: 6.0 %
+TEMP: 25.8 C  |  UMID: 5.0 %
+TEMP: 25.9 C  |  UMID: 14.0 %
+TEMP: 25.9 C  |  UMID: 5.0 %
+TEMP: 26.1 C  |  UMID: 6.0 %
+TEMP: 26.1 C  |  UMID: 20.0 %
+TEMP: 26.7 C  |  UMID: 6.0 %
+TEMP: 26.2 C  |  UMID: 95.0 %
+TEMP: 26.2 C  |  UMID: 26.0 %
+TEMP: 26.1 C  |  UMID: 6.0 %
+TEMP: 25.9 C  |  UMID: 19.0 %
+TEMP: 25.9 C  |  UMID: 5.0 %
+TEMP: 26.0 C  |  UMID: 6.0 %
+TEMP: 25.7 C  |  UMID: 5.0 %
+TEMP: 25.6 C  |  UMID: 16.0 %
+TEMP: 25.6 C  |  UMID: 5.0 %
